@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Backend%20Engineer%20%E2%9A%99%EF%B8%8F%C2%8F;Go%20%C2%B7%20Python%20%C2%B7%20Distributed%20Systems;Building%20things%20that%20scale%20%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Backend%20Engineer%20%E2%9A%99%EF%B8%8F%C2%8F;Javascript%20%C2%B7%20Python%20%C2%B7%20Distributed%20Systems;Building%20things%20that%20scale%20%F0%9F%9A%80)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,7 +18,7 @@
 ## 🛠️ Tech Stack
 
 **Languages:**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-7334b2?style=for-the-badge) ![Bash](https://img.shields.io/badge/Bash-a134b2?style=for-the-badge)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-7334b2?style=for-the-badge) ![Bash](https://img.shields.io/badge/Bash-a134b2?style=for-the-badge) ![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
 
 **Frameworks & Libraries:**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-34aeb2?style=for-the-badge) ![Gin](https://img.shields.io/badge/Gin-b23490?style=for-the-badge) ![Celery](https://img.shields.io/badge/Celery-b28c34?style=for-the-badge)
@@ -33,11 +33,11 @@
 
 <div align="center">
 
-![Hassan Raza's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zaddic&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Hassan Raza's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zaddic&show_icons=true&theme=dark&hide_border=true&count_private=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zaddic&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zaddic&theme=dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zaddic&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zaddic&layout=compact&theme=dark&hide_border=true)
 
 </div>
 
